@@ -1,18 +1,3 @@
-<!--
-  BEFORE PUBLISHING: two placeholders still need Ritwik's usernames.
-    LEETCODE_USER  -> his LeetCode username (section 07; find and replace every one)
-    TUF_USER       -> his takeUforward (Striver) username (section 07; find and replace every one)
-  Replace both, then delete this note.
-
-  Profile README for the repo reukendoy25/reukendoy25. v4, 22 Dec 2026.
-  Every number comes from the merged CV and the portfolio's data file. The pictures in assets/ come in
-  a light and a dark version; GitHub shows the one that matches the reader's theme. Animated ones stand
-  still for readers who asked their system for reduced motion. stats-*, languages-* and contrib-* are
-  redrawn daily by .github/workflows/cards.yml; the rest by scripts/static_cards.py.
-  Three pieces are drawn by outside services, not by this repo: the streak card (streak-stats.demolab.com),
-  the LeetCode card (leetcard.jacoblin.cool) and the Buy Me a Coffee button (cdn.buymeacoffee.com).
--->
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
   <img alt="Ritwik Chaturvedi. Metallurgy at IIT Kharagpur; I build machine learning systems end to end, and the product thinking around them. A Python prompt types what I am building, my M.Tech project and the roles I am open to, beside slices through a gyroid lattice." src="assets/hero-light.svg" width="100%">
@@ -139,10 +124,10 @@ stack = {
 <table>
 <tr>
 <td width="56%" valign="top">
-<a href="https://leetcode.com/u/LEETCODE_USER/">
+<a href="https://leetcode.com/u/Ritwik2512/">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/LEETCODE_USER?theme=dark&font=Schibsted%20Grotesk&ext=heatmap">
-  <img alt="LeetCode card for LEETCODE_USER: problems solved by difficulty, and a heatmap of daily submissions over the past year" src="https://leetcard.jacoblin.cool/LEETCODE_USER?theme=light&font=Schibsted%20Grotesk&ext=heatmap" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/Ritwik2512?theme=dark&font=Schibsted%20Grotesk&ext=heatmap">
+  <img alt="LeetCode card for Ritwik2512: problems solved by difficulty, and a heatmap of daily submissions over the past year" src="https://leetcard.jacoblin.cool/Ritwik2512?theme=light&font=Schibsted%20Grotesk&ext=heatmap" width="100%">
 </picture>
 </a>
 </td>
@@ -150,8 +135,8 @@ stack = {
 <b>Data structures and algorithms</b><br>
 <sub>LeetCode for daily practice, and Striver's A2Z DSA sheet on takeUforward for the syllabus.</sub>
 <br><br>
-<a href="https://leetcode.com/u/LEETCODE_USER/"><code>leetcode</code></a>&nbsp;
-<a href="https://takeuforward.org/profile/TUF_USER"><code>takeuforward</code></a>
+<a href="https://leetcode.com/u/Ritwik2512/"><code>leetcode</code></a>&nbsp;
+<a href="https://takeuforward.org/profile/Reukendoy25"><code>takeuforward</code></a>
 </td>
 </tr>
 </table>
