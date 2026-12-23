@@ -1,179 +1,201 @@
+<!--
+  Profile README for reukendoy25/reukendoy25. v5, 23 Dec 2026.
+  Numbers come from the portfolio's checked content (src/data.ts) and from the public repos.
+  Pictures: scripts/profile_cards.py draws the header, the result tiles and the stack chips;
+  scripts/static_cards.py draws the journey map. Every picture has a light and a dark file, switched with <picture>.
+-->
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img alt="Ritwik Chaturvedi. Metallurgy at IIT Kharagpur; I build machine learning systems end to end, and the product thinking around them. A Python prompt types what I am building, my M.Tech project and the roles I am open to, beside slices through a gyroid lattice." src="assets/hero-light.svg" width="100%">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/header-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/header-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img alt="Ritwik Chaturvedi. Ask me for the code or the strategy deck. I make both. Final year at IIT Kharagpur, B.Tech + M.Tech in Metallurgical and Materials Engineering, CGPA 8.31." src="assets/header-light.svg" width="100%">
 </picture>
 
-<p>
-<a href="https://ritwik-chaturvedi.vercel.app"><b>ritwik-chaturvedi.vercel.app</b></a>
-&nbsp;&middot;&nbsp;
-<a href="https://www.linkedin.com/in/ritwik-chaturvedi-010606269/">LinkedIn</a>
-&nbsp;&middot;&nbsp;
-<a href="mailto:ritwikchaturvedi1@gmail.com">ritwikchaturvedi1@gmail.com</a>
-&nbsp;&middot;&nbsp;
-open to ML engineering and product roles
-</p>
+**[ritwik-chaturvedi.vercel.app](https://ritwik-chaturvedi.vercel.app)** &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/ritwik-chaturvedi-010606269/) &nbsp;·&nbsp; [LeetCode](https://leetcode.com/u/Ritwik2512/)<br>
+<sub>Open to ML engineering and product roles.</sub>
 
-<p>
-<a href="#01-now"><code>01 now</code></a>&nbsp;
-<a href="#02-work"><code>02 work</code></a>&nbsp;
-<a href="#03-results"><code>03 results</code></a>&nbsp;
-<a href="#04-code"><code>04 code</code></a>&nbsp;
-<a href="#05-journey"><code>05 journey</code></a>&nbsp;
-<a href="#06-stack"><code>06 stack</code></a>&nbsp;
-<a href="#07-practice"><code>07 practice</code></a>&nbsp;
-<a href="#08-activity"><code>08 activity</code></a>&nbsp;
-<a href="#09-contact"><code>09 contact</code></a>
-</p>
+<sub><a href="#01-now"><code>01 now</code></a>&nbsp; <a href="#02-work"><code>02 work</code></a>&nbsp; <a href="#03-projects"><code>03 projects</code></a>&nbsp; <a href="#04-code"><code>04 code</code></a>&nbsp; <a href="#05-stack"><code>05 stack</code></a>&nbsp; <a href="#06-journey"><code>06 journey</code></a>&nbsp; <a href="#07-elsewhere"><code>07 elsewhere</code></a></sub>
 
 ### `01` now
 
-I build machine learning systems end to end, from the model to the API it ships behind, and then work out what the business should do with them.
+<img src="assets/draxel-orb.png" width="20" height="20" align="top" alt="Draxel logo">&nbsp; **Draxel**, a job-search tool for the Indian market. Private while I build it.
 
-- **Building Draxel**, a job-search tool for the Indian market. Private while I build it.
-- **M.Tech project:** a generative model that designs 3D-printable shape memory alloy lattices (gyroid, Schwarz P and diamond).
-- **Studying:** final year of a five-year B.Tech (Hons.) + M.Tech in Metallurgical and Materials Engineering at IIT Kharagpur. CGPA 8.31, micro-specialisations in AI and in entrepreneurship.
+**M.Tech project:** a generative model that designs 3D-printable shape memory alloy lattices: gyroid, Schwarz P and diamond.
+
+**Final year** of a five-year B.Tech (Hons.) + M.Tech in Metallurgical and Materials Engineering at IIT Kharagpur. CGPA 8.31, with micro-specialisations in AI and in entrepreneurship.
 
 ### `02` work
 
-Most of my internships had two halves, so each row has two lines: <code>1 engineering</code> for what I built, <code>2 product</code> or <code>2 strategy</code> for what I owned or decided.
-
-<table>
-<tr>
-<td width="31%" valign="top"><b>NoBroker</b><br><sub>Bengaluru &middot; May&ndash;Jul 2026<br>ML Engineer + Business Strategy Intern</sub></td>
-<td valign="top">
-<code>1 engineering</code> A stacking ensemble (CatBoost and KNN under Ridge) that prices homes: 18.95% MAPE on 30K+ sales, 30 features including Uber H3 grids, grouped 5-fold validation. A RAG layer on ChromaDB, Groq and Sentence-Transformers explains each price; served with FastAPI, Docker and GitHub Actions. Cut a 16-second login to 2 seconds.<br>
-<code>2 product</code> Owned the valuation product: RICE roadmap, north-star metric, unit economics. Priced listings went from 3.8% to 79.9%; error from 22.4% to 19%. Offered a pre-placement interview. <a href="https://reukendoy-nobroker-valuation.hf.space/login">Demo</a>
-</td>
-</tr>
-<tr>
-<td valign="top"><b>EY</b><br><sub>Gurugram, hybrid &middot; Jun&ndash;Sep 2025<br>Business Analyst Intern, Finance Transformation</sub></td>
-<td valign="top">
-<code>1 engineering</code> EV charging demand forecasting with an SVR + XGBoost blend: 6.43% MAPE on held-out days.<br>
-<code>2 strategy</code> An 18-month GenAI roadmap with 5 use cases for a carmaker's finance team.
-</td>
-</tr>
-<tr>
-<td valign="top"><b>Groww</b><br><sub>Bengaluru, onsite &middot; May&ndash;Jul 2025<br>AI Engineer + Product Management Intern</sub></td>
-<td valign="top">
-<code>1 engineering</code> A 6-node LangGraph voice and support agent: cross-lingual routing under 5 ms, FAISS retrieval, and Mistral-7B in 4-bit NF4 that cut GPU memory 86%, from 28 GB to 4 GB, on one T4.<br>
-<code>2 product</code> Go-to-market for 150+ mutual fund distributors (Rs 100 Cr+ AUM). A letter of recommendation from the CEO.
-</td>
-</tr>
-<tr>
-<td valign="top"><b>State Bank of Mauritius</b><br><sub>project, from New Delhi &middot; Dec 2024&ndash;Jan 2025</sub></td>
-<td valign="top">
-<code>1 engineering</code> Card fraud detection on 555K transactions where about 1% are fraud: XGBoost, ROC-AUC 0.97. An Isolation Forest trained with no fraud labels gave the best precision for a review queue.
-</td>
-</tr>
-<tr>
-<td valign="top"><b>NCAIR, IIT Bombay</b><br><sub>Mumbai, in person &middot; May&ndash;Jul 2024<br>Vision Systems Research Intern</sub></td>
-<td valign="top">
-<code>1 engineering</code> Stereo depth and YOLOv3 object detection on a CPU only, at about 30 frames a second.
-</td>
-</tr>
-<tr>
-<td valign="top"><b>AmEx Campus Challenge</b><br><sub>an IIT Kharagpur competition &middot; 2025, 2026</sub></td>
-<td valign="top">
-<code>1 engineering</code> 2025: learning-to-rank for offers, MAP@7 0.5695.<br>
-<code>2 strategy</code> 2026, Strategy Track: a profitability framework at 89.1% accuracy, which found 23% of a 500K-account card portfolio misvalued.
-</td>
-</tr>
-</table>
-
-### `03` results
+Most of my internships had two halves: what I built, and what I owned or decided. Each place below keeps both, with one result on top.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/results-dark.svg">
-  <img alt="Results: NoBroker listings priced 3.8% to 79.9%; NoBroker price error 22.4% to 19%; Groww GPU memory 28 GB to 4 GB; Groww routing under 5 ms; SBM card fraud ROC-AUC 0.97; EY EV demand forecast 6.43% MAPE; AmEx offer ranking MAP@7 0.5695; AmEx strategy track 89.1% accuracy." src="assets/results-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/work/price-dark.svg">
+  <img alt="79.9% of listings priced, up from 3.8%. NoBroker, 2026." src="assets/work/price-light.svg" width="320">
 </picture>
+
+**NoBroker** · ML Engineer + Business Strategy Intern · Bengaluru, May–Jul 2026<br>
+<code>build</code> A stacked model (CatBoost and KNN under Ridge) prices homes at 18.95% mean error across 30K+ sales, checked with grouped 5-fold validation. 30 features, including Uber H3 hexagons. A retrieval layer on ChromaDB explains each price; served with FastAPI and Docker. Cut a 16-second login to 2 seconds.<br>
+<code>own</code> The valuation product: RICE roadmap, north-star metric, unit economics. Price error fell from 22.4% to 19%. Offered a pre-placement interview.<br>
+<sub>[case study](https://ritwik-chaturvedi.vercel.app/#work/price) · [live demo](https://reukendoy-nobroker-valuation.hf.space/login) · code is private</sub>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/work/voice-dark.svg">
+  <img alt="GPU memory down 86%, from 28 GB to 4 GB. Groww, 2025." src="assets/work/voice-light.svg" width="320">
+</picture>
+
+**Groww** · AI Engineer + Product Management Intern · Bengaluru, May–Jul 2025<br>
+<code>build</code> A Hindi and English support voice agent: Whisper speech-to-text, MiniLM intent routing in under 5 ms, FAISS retrieval feeding Mistral-7B in 4-bit NF4 on one T4 GPU, and VADER sentiment that hands upset callers to a person.<br>
+<code>own</code> Go-to-market for 150+ mutual fund distributors managing Rs 100 Cr+, built on 21 years of NIFTY data. A letter of recommendation from the CEO.<br>
+<sub>[code](https://github.com/reukendoy25/Groww-Voice-Agent) · [case study](https://ritwik-chaturvedi.vercel.app/#work/voice) · [go-to-market](https://ritwik-chaturvedi.vercel.app/#work/mfd)</sub>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/work/ev-dark.svg">
+  <img alt="6.43% mean error on held-out days. EY, 2025." src="assets/work/ev-light.svg" width="320">
+</picture>
+
+**EY** · Business Analyst Intern, Finance Transformation · Gurugram, hybrid, Jun–Sep 2025<br>
+<code>build</code> Daily EV charging demand: 30-day lags and Fourier terms, SVR and XGBoost tuned on time-ordered splits and blended by Nelder-Mead. 6.43% mean error on held-out days.<br>
+<code>own</code> An 18-month GenAI roadmap with 5 use cases for a carmaker's finance team, mapped across a 7-stage value chain.<br>
+<sub>[code](https://github.com/reukendoy25/EY-EV_Demand-Forecasting) · [case study](https://ritwik-chaturvedi.vercel.app/#work/ev) · [roadmap](https://ritwik-chaturvedi.vercel.app/#work/auto)</sub>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/work/fraud-dark.svg">
+  <img alt="ROC-AUC 0.97 on 555K card transactions. State Bank of Mauritius, 2025." src="assets/work/fraud-light.svg" width="320">
+</picture>
+
+**State Bank of Mauritius** · Fraud detection project · from New Delhi, Dec 2024–Jan 2025<br>
+<code>build</code> Card fraud on 555K+ transactions where 1 in 100 is fraud: undersampling plus SMOTE, 14 engineered features, XGBoost at ROC-AUC 0.97.<br>
+<code>found</code> An Isolation Forest trained with no fraud labels gave higher precision (0.58 against 0.49), the better pick for a review queue.<br>
+<sub>[case study](https://ritwik-chaturvedi.vercel.app/#work/fraud)</sub>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/work/vision-dark.svg">
+  <img alt="About 30 frames a second of stereo depth on a plain CPU. NCAIR, IIT Bombay, 2024." src="assets/work/vision-light.svg" width="320">
+</picture>
+
+**NCAIR, IIT Bombay** · Vision Systems Research Intern · Mumbai, May–Jul 2024<br>
+<code>build</code> Stereo depth and YOLOv3 detection on a CPU with no GPU, plus face tracking and a sitting-pose check. Under Prof. Asim Tewari.<br>
+<code>research</code> Mapped each detected face onto the disparity map to read its distance from two cameras.<br>
+<sub>[code](https://github.com/reukendoy25/NCAIR) · [case study](https://ritwik-chaturvedi.vercel.app/#work/vision)</sub>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/work/amex-dark.svg">
+  <img alt="23% of a 500K-account card portfolio found misvalued. AmEx Campus Challenge, 2026." src="assets/work/amex-light.svg" width="320">
+</picture>
+
+**AmEx Campus Challenge** · an IIT Kharagpur competition · 2025 and 2026<br>
+<code>strategy</code> 2026 Strategy Track: a model at 89.1% accuracy sorted a 500K-account card portfolio by real value. 23% was misvalued, and interest was about 80% of revenue.<br>
+<code>build</code> 2025: ranked offers for 46,550 customers with a LightGBM classifier feeding an XGBoost ranker. MAP@7 0.5695.<br>
+<sub>[strategy case](https://ritwik-chaturvedi.vercel.app/#work/amex-st) · [ranking case](https://ritwik-chaturvedi.vercel.app/#work/amex-ds)</sub>
+
+### `03` projects
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/work/lattice-dark.svg">
+  <img alt="2.53 times faster sampling than 50-step DDIM. M.Tech project, 2026." src="assets/work/lattice-light.svg" width="320">
+</picture>
+
+**Generating lattices with a model** · M.Tech project, IIT Kharagpur<br>
+A 3D U-Net trained with flow matching on voxel lattices proposes new triply periodic minimal surfaces, the light and stiff lattices a 3D printer can make. 20 sampling steps.<br>
+<sub>[case study, with shapes to try](https://ritwik-chaturvedi.vercel.app/#work/lattice)</sub>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/work/nl2sql-dark.svg">
+  <img alt="17 metrics every SQL plan is checked against. IIT Kharagpur, 2026." src="assets/work/nl2sql-light.svg" width="320">
+</picture>
+
+**Ask-in-English analytics** · Inter Hall Data Analytics, IIT Kharagpur<br>
+Hall administrators ask in plain English and get checked SQL answers. An NL-to-SQL agent on FastAPI validates every plan against a registry of 17 metrics, so it cannot invent SQL. A 14,920-row PostgreSQL star schema; AWS EC2 behind Nginx, GitHub Actions CI/CD.<br>
+<sub>[case study](https://ritwik-chaturvedi.vercel.app/#work/nl2sql)</sub>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/work/udp-dark.svg">
+  <img alt="Files arrive byte-exact through 30% packet loss. C++, 2025." src="assets/work/udp-light.svg" width="320">
+</picture>
+
+**Reliable delivery over UDP** · C++<br>
+TCP-style in-order delivery rebuilt on raw UDP sockets: Go-Back-N with a sliding window, cumulative ACKs and a 14-byte header. A lossy-channel test checks every transfer with SHA-256 at 5 to 30% loss.<br>
+<sub>[code](https://github.com/reukendoy25/SDE-Projects) · [case study](https://ritwik-chaturvedi.vercel.app/#work/udp)</sub>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/work/scheduler-dark.svg">
+  <img alt="1.2 ticks mean response time with MLFQ. C++, 2025." src="assets/work/scheduler-light.svg" width="320">
+</picture>
+
+**CPU scheduler simulator** · C++<br>
+FCFS, SJF, STCF, Priority, Round Robin and a multi-level feedback queue, raced on the same jobs. STCF gives the best turnaround (12.2 ticks), MLFQ the best response (1.2 ticks).<br>
+<sub>[code](https://github.com/reukendoy25/SDE-Projects) · [case study](https://ritwik-chaturvedi.vercel.app/#work/scheduler)</sub>
+
+More, with the details behind each number, on **[ritwik-chaturvedi.vercel.app](https://ritwik-chaturvedi.vercel.app)**.
 
 ### `04` code
 
-<pre>
-<a href="https://github.com/reukendoy25/Groww-Voice-Agent">Groww-Voice-Agent/</a>         python   voice in, voice out: Whisper, MiniLM, FAISS, 4-bit Mistral-7B
-<a href="https://github.com/reukendoy25/EY-EV_Demand-Forecasting">EY-EV_Demand-Forecasting/</a>  python   daily EV charging demand: lag + Fourier features, SVR, XGBoost
-<a href="https://github.com/reukendoy25/SBM-FX-ENGINE">SBM-FX-ENGINE/</a>             python   FX anomalies and next-day rates: Isolation Forest, LSTM, Flask
-<a href="https://github.com/reukendoy25/NCAIR">NCAIR/</a>                     python   real-time vision on a CPU: face tracking, pose, YOLO
-<a href="https://github.com/reukendoy25/SDE-Projects">SDE-Projects/</a>              c++      Go-Back-N file transfer over UDP; six CPU schedulers
-draxel/                    private  job-search tool for the Indian market, in progress
-</pre>
+- [**Groww-Voice-Agent**](https://github.com/reukendoy25/Groww-Voice-Agent) <sub>Python</sub><br>Hindi and English support calls: Whisper in, MiniLM intent routing, FAISS and 4-bit Mistral-7B answers, XTTS out, behind a FastAPI WebSocket server.
+- [**EY-EV_Demand-Forecasting**](https://github.com/reukendoy25/EY-EV_Demand-Forecasting) <sub>Python</sub><br>Daily EV charging demand from public EIA price data: lag and Fourier features, SVR and XGBoost, a Streamlit dashboard.
+- [**SDE-Projects**](https://github.com/reukendoy25/SDE-Projects) <sub>C++</sub><br>Go-Back-N file transfer over UDP, and a simulator for six CPU schedulers.
+- [**NCAIR**](https://github.com/reukendoy25/NCAIR) <sub>Python</sub><br>Real-time vision on a CPU: face tracking, a sitting-pose check, object speed, YOLO.
+- [**SBM-FX-ENGINE**](https://github.com/reukendoy25/SBM-FX-ENGINE) <sub>Python</sub><br>FX anomalies and next-day rates: Isolation Forest, an LSTM, FinBERT, behind a Flask API.
 
-More projects, with the details behind each number, on [ritwik-chaturvedi.vercel.app](https://ritwik-chaturvedi.vercel.app).
+### `05` stack
 
-### `05` journey
+**Languages**<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/python-dark.svg"><img src="assets/chips/python-light.svg" height="24" alt="Python"></picture> &nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/sql-dark.svg"><img src="assets/chips/sql-light.svg" height="24" alt="SQL"></picture> &nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/cpp-dark.svg"><img src="assets/chips/cpp-light.svg" height="24" alt="C++"></picture> &nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/c-dark.svg"><img src="assets/chips/c-light.svg" height="24" alt="C"></picture>
+
+**Modelling**<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/scikit-learn-dark.svg"><img src="assets/chips/scikit-learn-light.svg" height="24" alt="scikit-learn"></picture> &nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/xgboost-dark.svg"><img src="assets/chips/xgboost-light.svg" height="24" alt="XGBoost"></picture> &nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/lightgbm-dark.svg"><img src="assets/chips/lightgbm-light.svg" height="24" alt="LightGBM"></picture> &nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/catboost-dark.svg"><img src="assets/chips/catboost-light.svg" height="24" alt="CatBoost"></picture> &nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/pytorch-dark.svg"><img src="assets/chips/pytorch-light.svg" height="24" alt="PyTorch"></picture> &nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/tensorflow-dark.svg"><img src="assets/chips/tensorflow-light.svg" height="24" alt="TensorFlow"></picture> &nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/keras-dark.svg"><img src="assets/chips/keras-light.svg" height="24" alt="Keras"></picture> &nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/hugging-face-dark.svg"><img src="assets/chips/hugging-face-light.svg" height="24" alt="Hugging Face"></picture> &nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/pandas-dark.svg"><img src="assets/chips/pandas-light.svg" height="24" alt="pandas"></picture>
+
+**LLM systems**<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/langchain-dark.svg"><img src="assets/chips/langchain-light.svg" height="24" alt="LangChain"></picture> &nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/langgraph-dark.svg"><img src="assets/chips/langgraph-light.svg" height="24" alt="LangGraph"></picture> &nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/faiss-dark.svg"><img src="assets/chips/faiss-light.svg" height="24" alt="FAISS"></picture> &nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/chromadb-dark.svg"><img src="assets/chips/chromadb-light.svg" height="24" alt="ChromaDB"></picture> &nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/mcp-dark.svg"><img src="assets/chips/mcp-light.svg" height="24" alt="MCP"></picture> &nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/rag-dark.svg"><img src="assets/chips/rag-light.svg" height="24" alt="RAG"></picture>
+
+**Shipping**<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/fastapi-dark.svg"><img src="assets/chips/fastapi-light.svg" height="24" alt="FastAPI"></picture> &nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/docker-dark.svg"><img src="assets/chips/docker-light.svg" height="24" alt="Docker"></picture> &nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/github-actions-dark.svg"><img src="assets/chips/github-actions-light.svg" height="24" alt="GitHub Actions"></picture> &nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/aws-s3-and-ec2-dark.svg"><img src="assets/chips/aws-s3-and-ec2-light.svg" height="24" alt="AWS S3 and EC2"></picture> &nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/cloudflare-dark.svg"><img src="assets/chips/cloudflare-light.svg" height="24" alt="Cloudflare"></picture> &nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/mlflow-dark.svg"><img src="assets/chips/mlflow-light.svg" height="24" alt="MLflow"></picture> &nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/dvc-dark.svg"><img src="assets/chips/dvc-light.svg" height="24" alt="DVC"></picture> &nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/git-dark.svg"><img src="assets/chips/git-light.svg" height="24" alt="Git"></picture>
+
+**Product**<br>
+RICE &nbsp;&nbsp; MoSCoW &nbsp;&nbsp; unit economics &nbsp;&nbsp; north-star metrics &nbsp;&nbsp; Pyramid Principle &nbsp;&nbsp; market sizing
+
+### `06` journey
+
+Born in Kolkata, school in Delhi, IIT Kharagpur from 2022; internships in Mumbai, New Delhi, Bengaluru and Gurugram.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/journey-dark.svg">
   <img alt="My route so far, on a latitude and longitude grid: Kolkata until 2008; Delhi 2008 to 2022, JEE Advanced 2022; Kharagpur from November 2022, IIT Kharagpur; Mumbai May to July 2024, NCAIR at IIT Bombay; New Delhi December 2024 to January 2025, State Bank of Mauritius project; Bengaluru May to July 2025, Groww; Gurugram June to September 2025, EY; Bengaluru May to July 2026, NoBroker; Kharagpur now." src="assets/journey-light.svg" width="100%">
 </picture>
 
-### `06` stack
+### `07` elsewhere
 
-```python
-stack = {
-    "languages":  ["Python", "SQL", "C++", "C"],
-    "modelling":  ["PyTorch", "TensorFlow", "scikit-learn", "XGBoost", "LightGBM", "CatBoost", "Hugging Face"],
-    "llm":        ["LangGraph", "LangChain", "FAISS", "ChromaDB", "RAG", "MCP"],
-    "shipping":   ["FastAPI", "Docker", "GitHub Actions", "AWS", "MLflow", "DVC"],
-    "product":    ["RICE", "unit economics", "north-star metrics"],
-}
-```
+**[ritwik-chaturvedi.vercel.app](https://ritwik-chaturvedi.vercel.app)** &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/ritwik-chaturvedi-010606269/) &nbsp;·&nbsp; [LeetCode](https://leetcode.com/u/Ritwik2512/) &nbsp;·&nbsp; [takeUforward](https://takeuforward.org/profile/Reukendoy25)
 
-### `07` practice
-
-<table>
-<tr>
-<td width="56%" valign="top">
-<a href="https://leetcode.com/u/Ritwik2512/">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/Ritwik2512?theme=dark&font=Schibsted%20Grotesk&ext=heatmap">
-  <img alt="LeetCode card for Ritwik2512: problems solved by difficulty, and a heatmap of daily submissions over the past year" src="https://leetcard.jacoblin.cool/Ritwik2512?theme=light&font=Schibsted%20Grotesk&ext=heatmap" width="100%">
-</picture>
-</a>
-</td>
-<td valign="top">
-<b>Data structures and algorithms</b><br>
-<sub>LeetCode for daily practice, and Striver's A2Z DSA sheet on takeUforward for the syllabus.</sub>
-<br><br>
-<a href="https://leetcode.com/u/Ritwik2512/"><code>leetcode</code></a>&nbsp;
-<a href="https://takeuforward.org/profile/Reukendoy25"><code>takeuforward</code></a>
-</td>
-</tr>
-</table>
-
-### `08` activity
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/contrib-dark.svg">
-  <img alt="My GitHub contribution calendar for the past year, redrawn daily by a GitHub Action, with a line that sweeps across the weeks." src="assets/contrib-light.svg" width="100%">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=reukendoy25&card_width=880&border_radius=6&background=0C0E10&border=23272B&stroke=23272B&ring=E8EAEC&fire=E8EAEC&currStreakNum=E8EAEC&sideNums=E8EAEC&currStreakLabel=E8EAEC&sideLabels=8B939B&dates=8B939B">
-  <img alt="GitHub contribution streak for reukendoy25: total contributions, current streak and longest streak" src="https://streak-stats.demolab.com/?user=reukendoy25&card_width=880&border_radius=6&background=FFFFFF&border=DFE2E5&stroke=DFE2E5&ring=0C0E10&fire=0C0E10&currStreakNum=0C0E10&sideNums=0C0E10&currStreakLabel=0C0E10&sideLabels=5B636B&dates=5B636B" width="100%">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-  <img alt="GitHub stats for reukendoy25, redrawn daily from the GitHub API" src="assets/stats-light.svg" width="49%">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
-  <img alt="Share of code by language in the public repos of reukendoy25" src="assets/languages-light.svg" width="49%">
-</picture>
-
-### `09` contact
-
-[ritwikchaturvedi1@gmail.com](mailto:ritwikchaturvedi1@gmail.com) &nbsp;&middot;&nbsp; [LinkedIn](https://www.linkedin.com/in/ritwik-chaturvedi-010606269/) &nbsp;&middot;&nbsp; [ritwik-chaturvedi.vercel.app](https://ritwik-chaturvedi.vercel.app)
-
-Open to ML engineering and product roles. If something here helped you, a coffee keeps the side projects going.
-
-<a href="https://buymeacoffee.com/reukendoy25"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" height="42"></a>
+Also: Google Gemini Ambassador finalist (2026) · HSBC × HKU case challenge semi-finalist · Accenture Strategy Connect S4 semi-finalist · Overnite Coding Challenge finalist, Kshitij 2024 · McKinsey Forward (2025) · NISM-XV research analyst certification.
 
 <details>
-<summary><code>&gt;&gt;&gt; help(this_page)</code></summary>
+<summary><sub>about this page</sub></summary>
 <br>
 
-Nothing here runs JavaScript: GitHub strips it. The moving parts are CSS keyframes inside plain SVG files, each drawn in a light and a dark version and switched with `<picture>`. Every animation stops for readers who ask their system for reduced motion. The lattice is a gyroid, cut at eight depths; the map is a latitude and longitude grid with each city placed to scale. A GitHub Action redraws the calendar, stats and languages cards every morning from GitHub's own API, using only the repo's built-in token; the code that draws them is in [`scripts/`](scripts). Three pieces come from outside services: the streak card ([github-readme-streak-stats](https://github.com/DenverCoder1/github-readme-streak-stats)), the LeetCode card ([LeetCode-Stats-Card](https://github.com/JacobLinCool/LeetCode-Stats-Card)) and the Buy Me a Coffee button.
+<sub>Plain Markdown and SVG: GitHub runs no scripts here. Each picture comes in a light and a dark file, switched with `<picture>`, and the header has a narrower version for phones. In the stack, each logo and its name are one small picture, so a line never breaks between them. The lattice behind the name is eight slices through a gyroid that fade into each other; it stands still for readers who ask their system for less motion. The code that draws the pictures is in [`scripts/`](scripts). Fonts: Martian Mono and Schibsted Grotesk (SIL Open Font License). Technology marks belong to their owners and are shown unchanged; the Git logo is by Jason Long, CC BY 3.0. Full list in [`assets/CREDITS.md`](assets/CREDITS.md).</sub>
 
 </details>

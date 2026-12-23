@@ -41,11 +41,12 @@ HERE = Path(__file__).resolve().parent
 FONTS = HERE.parent / "assets" / "fonts"
 
 # The same design tokens as the portfolio site. Neutral greys only, one accent kept for what is live or
-# important (the typing caret, the "after" bars, the moving dot): amber on dark, cobalt on light.
+# important (the result numbers, the lattice, the moving dot): cobalt #2448ff on light, #8ea0ff on dark,
+# the same pair as the portfolio site.
 # No cream or paper tones.
 THEMES = {
     "dark": {"ground": "#0c0e10", "surface": "#14171a", "rule": "#23272b",
-             "ink": "#e8eaec", "muted": "#8b939b", "accent": "#f0a43a"},
+             "ink": "#e8eaec", "muted": "#8b939b", "accent": "#8ea0ff"},
     "light": {"ground": "#ffffff", "surface": "#f4f5f6", "rule": "#dfe2e5",
               "ink": "#0c0e10", "muted": "#5b636b", "accent": "#2448ff"},
 }

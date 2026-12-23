@@ -416,16 +416,12 @@ FIRST_LANGS = {"Python": 366705, "HTML": 39427, "C++": 25479, "Dockerfile": 2608
 
 
 def main() -> None:
+    """v5 (23 Dec 2026): the README shows only the journey map from this file. hero() and results()
+    are kept for reference; the header and the result tiles are drawn by profile_cards.py."""
     OUT.mkdir(parents=True, exist_ok=True)
     for theme in cards.THEMES:
-        for name, fn in (("hero", hero), ("journey", journey), ("results", results)):
-            (OUT / f"{name}-{theme}.svg").write_text(fn(theme), encoding="utf-8")
-        if "--first" in sys.argv or not (OUT / f"stats-{theme}.svg").exists():
-            (OUT / f"stats-{theme}.svg").write_text(cards.stats_svg(theme, USER, None), encoding="utf-8")
-            (OUT / f"languages-{theme}.svg").write_text(cards.languages_svg(
-                theme, USER, FIRST_LANGS, "6 public repos, cloned 16 Dec 2026"), encoding="utf-8")
-            (OUT / f"contrib-{theme}.svg").write_text(cards.contrib_svg(theme, USER, None), encoding="utf-8")
-    for f in sorted(OUT.glob("*.svg")):
+        (OUT / f"journey-{theme}.svg").write_text(journey(theme), encoding="utf-8")
+    for f in sorted(OUT.glob("journey-*.svg")):
         print(f"{f.stat().st_size / 1024:6.1f} KB  {f.name}")
 
 
