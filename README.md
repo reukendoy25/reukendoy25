@@ -12,7 +12,7 @@
   <img alt="Ritwik Chaturvedi. Ask me for the code or the strategy deck. I make both. Final year at IIT Kharagpur, B.Tech + M.Tech in Metallurgical and Materials Engineering, CGPA 8.31." src="assets/header-light.svg" width="100%">
 </picture>
 
-**[ritwik-chaturvedi.vercel.app](https://ritwik-chaturvedi.vercel.app)** &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/ritwik-chaturvedi-010606269/) &nbsp;·&nbsp; [LeetCode](https://leetcode.com/u/Ritwik2512/)<br>
+**[ritwik-chaturvedi.pages.dev](https://ritwik-chaturvedi.pages.dev)** &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/ritwik-chaturvedi-010606269/) &nbsp;·&nbsp; [LeetCode](https://leetcode.com/u/Ritwik2512/)<br>
 <sub>Open to ML engineering and product roles.</sub>
 
 <sub><a href="#01-now"><code>01 now</code></a>&nbsp; <a href="#02-work"><code>02 work</code></a>&nbsp; <a href="#03-projects"><code>03 projects</code></a>&nbsp; <a href="#04-code"><code>04 code</code></a>&nbsp; <a href="#05-stack"><code>05 stack</code></a>&nbsp; <a href="#06-journey"><code>06 journey</code></a>&nbsp; <a href="#07-elsewhere"><code>07 elsewhere</code></a></sub>
@@ -37,7 +37,7 @@ Most of my internships had two halves: what I built, and what I owned or decided
 **NoBroker** · ML Engineer + Business Strategy Intern · Bengaluru, May–Jul 2026<br>
 <code>build</code> A stacked model (CatBoost and KNN under Ridge) prices homes at 18.95% mean error across 30K+ sales, checked with grouped 5-fold validation. 30 features, including Uber H3 hexagons. A retrieval layer on ChromaDB explains each price; served with FastAPI and Docker. Cut a 16-second login to 2 seconds.<br>
 <code>own</code> The valuation product: RICE roadmap, north-star metric, unit economics. Price error fell from 22.4% to 19%. Offered a pre-placement interview.<br>
-<sub>[case study](https://ritwik-chaturvedi.vercel.app/#work/price) · [live demo](https://reukendoy-nobroker-valuation.hf.space/login) · code is private</sub>
+<sub>[case study](https://ritwik-chaturvedi.pages.dev/#work/price) · [live demo](https://reukendoy-nobroker-valuation.hf.space/login) · code is private</sub>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/work/voice-dark.svg">
@@ -47,7 +47,7 @@ Most of my internships had two halves: what I built, and what I owned or decided
 **Groww** · AI Engineer + Product Management Intern · Bengaluru, May–Jul 2025<br>
 <code>build</code> A Hindi and English support voice agent: Whisper speech-to-text, MiniLM intent routing in under 5 ms, FAISS retrieval feeding Mistral-7B in 4-bit NF4 on one T4 GPU, and VADER sentiment that hands upset callers to a person.<br>
 <code>own</code> Go-to-market for 150+ mutual fund distributors managing Rs 100 Cr+, built on 21 years of NIFTY data. A letter of recommendation from the CEO.<br>
-<sub>[code](https://github.com/reukendoy25/Groww-Voice-Agent) · [case study](https://ritwik-chaturvedi.vercel.app/#work/voice) · [go-to-market](https://ritwik-chaturvedi.vercel.app/#work/mfd)</sub>
+<sub>[code](https://github.com/reukendoy25/Groww-Voice-Agent) · [case study](https://ritwik-chaturvedi.pages.dev/#work/voice) · [go-to-market](https://ritwik-chaturvedi.pages.dev/#work/mfd)</sub>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/work/ev-dark.svg">
@@ -57,7 +57,7 @@ Most of my internships had two halves: what I built, and what I owned or decided
 **EY** · Business Analyst Intern, Finance Transformation · Gurugram, hybrid, Jun–Sep 2025<br>
 <code>build</code> Daily EV charging demand: 30-day lags and Fourier terms, SVR and XGBoost tuned on time-ordered splits and blended by Nelder-Mead. 6.43% mean error on held-out days.<br>
 <code>own</code> An 18-month GenAI roadmap with 5 use cases for a carmaker's finance team, mapped across a 7-stage value chain.<br>
-<sub>[code](https://github.com/reukendoy25/EY-EV_Demand-Forecasting) · [case study](https://ritwik-chaturvedi.vercel.app/#work/ev) · [roadmap](https://ritwik-chaturvedi.vercel.app/#work/auto)</sub>
+<sub>[code](https://github.com/reukendoy25/EY-EV_Demand-Forecasting) · [case study](https://ritwik-chaturvedi.pages.dev/#work/ev) · [roadmap](https://ritwik-chaturvedi.pages.dev/#work/auto)</sub>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/work/fraud-dark.svg">
@@ -67,7 +67,7 @@ Most of my internships had two halves: what I built, and what I owned or decided
 **State Bank of Mauritius** · Fraud detection project · from New Delhi, Dec 2024–Jan 2025<br>
 <code>build</code> Card fraud on 555K+ transactions where 1 in 100 is fraud: undersampling plus SMOTE, 14 engineered features, XGBoost at ROC-AUC 0.97.<br>
 <code>found</code> An Isolation Forest trained with no fraud labels gave higher precision (0.58 against 0.49), the better pick for a review queue.<br>
-<sub>[case study](https://ritwik-chaturvedi.vercel.app/#work/fraud)</sub>
+<sub>[case study](https://ritwik-chaturvedi.pages.dev/#work/fraud)</sub>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/work/vision-dark.svg">
@@ -77,7 +77,7 @@ Most of my internships had two halves: what I built, and what I owned or decided
 **NCAIR, IIT Bombay** · Vision Systems Research Intern · Mumbai, May–Jul 2024<br>
 <code>build</code> Stereo depth and YOLOv3 detection on a CPU with no GPU, plus face tracking and a sitting-pose check. Under Prof. Asim Tewari.<br>
 <code>research</code> Mapped each detected face onto the disparity map to read its distance from two cameras.<br>
-<sub>[code](https://github.com/reukendoy25/NCAIR) · [case study](https://ritwik-chaturvedi.vercel.app/#work/vision)</sub>
+<sub>[code](https://github.com/reukendoy25/NCAIR) · [case study](https://ritwik-chaturvedi.pages.dev/#work/vision)</sub>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/work/amex-dark.svg">
@@ -87,7 +87,7 @@ Most of my internships had two halves: what I built, and what I owned or decided
 **AmEx Campus Challenge** · an IIT Kharagpur competition · 2025 and 2026<br>
 <code>strategy</code> 2026 Strategy Track: a model at 89.1% accuracy sorted a 500K-account card portfolio by real value. 23% was misvalued, and interest was about 80% of revenue.<br>
 <code>build</code> 2025: ranked offers for 46,550 customers with a LightGBM classifier feeding an XGBoost ranker. MAP@7 0.5695.<br>
-<sub>[strategy case](https://ritwik-chaturvedi.vercel.app/#work/amex-st) · [ranking case](https://ritwik-chaturvedi.vercel.app/#work/amex-ds)</sub>
+<sub>[strategy case](https://ritwik-chaturvedi.pages.dev/#work/amex-st) · [ranking case](https://ritwik-chaturvedi.pages.dev/#work/amex-ds)</sub>
 
 ### `03` projects
 
@@ -98,7 +98,7 @@ Most of my internships had two halves: what I built, and what I owned or decided
 
 **Generating lattices with a model** · M.Tech project, IIT Kharagpur<br>
 A 3D U-Net trained with flow matching on voxel lattices proposes new triply periodic minimal surfaces, the light and stiff lattices a 3D printer can make. 20 sampling steps.<br>
-<sub>[case study, with shapes to try](https://ritwik-chaturvedi.vercel.app/#work/lattice)</sub>
+<sub>[case study, with shapes to try](https://ritwik-chaturvedi.pages.dev/#work/lattice)</sub>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/work/nl2sql-dark.svg">
@@ -107,7 +107,7 @@ A 3D U-Net trained with flow matching on voxel lattices proposes new triply peri
 
 **Ask-in-English analytics** · Inter Hall Data Analytics, IIT Kharagpur<br>
 Hall administrators ask in plain English and get checked SQL answers. An NL-to-SQL agent on FastAPI validates every plan against a registry of 17 metrics, so it cannot invent SQL. A 14,920-row PostgreSQL star schema; AWS EC2 behind Nginx, GitHub Actions CI/CD.<br>
-<sub>[case study](https://ritwik-chaturvedi.vercel.app/#work/nl2sql)</sub>
+<sub>[case study](https://ritwik-chaturvedi.pages.dev/#work/nl2sql)</sub>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/work/udp-dark.svg">
@@ -116,7 +116,7 @@ Hall administrators ask in plain English and get checked SQL answers. An NL-to-S
 
 **Reliable delivery over UDP** · C++<br>
 TCP-style in-order delivery rebuilt on raw UDP sockets: Go-Back-N with a sliding window, cumulative ACKs and a 14-byte header. A lossy-channel test checks every transfer with SHA-256 at 5 to 30% loss.<br>
-<sub>[code](https://github.com/reukendoy25/SDE-Projects) · [case study](https://ritwik-chaturvedi.vercel.app/#work/udp)</sub>
+<sub>[code](https://github.com/reukendoy25/SDE-Projects) · [case study](https://ritwik-chaturvedi.pages.dev/#work/udp)</sub>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/work/scheduler-dark.svg">
@@ -125,9 +125,9 @@ TCP-style in-order delivery rebuilt on raw UDP sockets: Go-Back-N with a sliding
 
 **CPU scheduler simulator** · C++<br>
 FCFS, SJF, STCF, Priority, Round Robin and a multi-level feedback queue, raced on the same jobs. STCF gives the best turnaround (12.2 ticks), MLFQ the best response (1.2 ticks).<br>
-<sub>[code](https://github.com/reukendoy25/SDE-Projects) · [case study](https://ritwik-chaturvedi.vercel.app/#work/scheduler)</sub>
+<sub>[code](https://github.com/reukendoy25/SDE-Projects) · [case study](https://ritwik-chaturvedi.pages.dev/#work/scheduler)</sub>
 
-More, with the details behind each number, on **[ritwik-chaturvedi.vercel.app](https://ritwik-chaturvedi.vercel.app)**.
+More, with the details behind each number, on **[ritwik-chaturvedi.pages.dev](https://ritwik-chaturvedi.pages.dev)**.
 
 ### `04` code
 
@@ -188,7 +188,7 @@ Born in Kolkata, school in Delhi, IIT Kharagpur from 2022; internships in Mumbai
 
 ### `07` elsewhere
 
-**[ritwik-chaturvedi.vercel.app](https://ritwik-chaturvedi.vercel.app)** &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/ritwik-chaturvedi-010606269/) &nbsp;·&nbsp; [LeetCode](https://leetcode.com/u/Ritwik2512/) &nbsp;·&nbsp; [takeUforward](https://takeuforward.org/profile/Reukendoy25)
+**[ritwik-chaturvedi.pages.dev](https://ritwik-chaturvedi.pages.dev)** &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/ritwik-chaturvedi-010606269/) &nbsp;·&nbsp; [LeetCode](https://leetcode.com/u/Ritwik2512/) &nbsp;·&nbsp; [takeUforward](https://takeuforward.org/profile/Reukendoy25)
 
 Also: Google Gemini Ambassador finalist (2026) · HSBC × HKU case challenge semi-finalist · Accenture Strategy Connect S4 semi-finalist · Overnite Coding Challenge finalist, Kshitij 2024 · McKinsey Forward (2025) · NISM-XV research analyst certification.
 
